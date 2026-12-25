@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "title": "Python Basics",
+        "content": "Learned Python variables, data types and operators."
+    },
+    {
+        "id": 2,
+        "title": "JSON Basics",
+        "content": "Learned JSON structure, objects, arrays and key-value pairs."
+    },
+    {
+        "id": 3,
+        "title": "File Handling",
+        "content": "Learned how to read and write JSON files using Python."
+    }
+]
