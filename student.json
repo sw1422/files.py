@@ -1,0 +1,12 @@
+{
+  "name": "Asha",
+  "city": "अहिल्यानगर",
+  "marks": 80,
+  "is_student": true,
+  "phone": null,
+  "skills": [
+    "Python",
+    "GitHub",
+    "JSON"
+  ]
+}
